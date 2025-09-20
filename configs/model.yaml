@@ -1,0 +1,7 @@
+model: clap-htsat-unfused
+sample_rate: 48000
+chunk_seconds: 10
+hop_seconds: 5
+pooling: mean
+l2_normalize: true
+device: auto

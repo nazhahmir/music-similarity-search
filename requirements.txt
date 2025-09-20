@@ -1,0 +1,26 @@
+# Core ML/audio
+torch
+torchaudio
+numpy
+soundfile
+librosa
+
+# Similarity search
+faiss-cpu
+
+# API 
+fastapi
+uvicorn
+pydantic
+
+# Data & config
+pandas
+pyyaml
+tqdm
+
+# Embeddings model
+laion-clap
+
+# Helpers
+huggingface-hub
+accelerate
